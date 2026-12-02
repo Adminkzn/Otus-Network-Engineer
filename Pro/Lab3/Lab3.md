@@ -2,7 +2,7 @@
 #### OSPF
 
 <p align="center">
-  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/31.jpg?raw=true" width="300">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/31.jpg?raw=true">
 </p>
 
 Цель:
