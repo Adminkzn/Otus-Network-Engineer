@@ -1,5 +1,5 @@
 ## Домашнее задание №2
-#### Проектирование сети
+#### PBR
 
 <p align="center">
   <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab2/img/1.jpg?raw=true" width="300">
