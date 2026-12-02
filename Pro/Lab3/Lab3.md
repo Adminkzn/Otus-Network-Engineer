@@ -11,6 +11,7 @@
 <br>
 <br>
 #### Маршрутизаторы R14-R15 находятся в зоне 0 - backbone.
+<br>
 
 <p align="center">
   <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/32.jpg?raw=true">
@@ -72,6 +73,7 @@ R12#write memory
 
 <br>
 <br>
+
 #### Маршрутизаторы R12-R13 находятся в зоне 10. Дополнительно к маршрутам должны получать маршрут по умолчанию.
 <br>
 <p align="center">
