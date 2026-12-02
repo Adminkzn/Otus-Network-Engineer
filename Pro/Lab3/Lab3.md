@@ -22,7 +22,7 @@ R15(config)#interface gigabitEthernet 0/1
 R15(config-if)#ip ospf 1 area 0
 R15(config-if)#exit
 R15(config)#end
-write memory
+R15#write memory
 ```
 
 #### Настройка R14
@@ -35,7 +35,7 @@ R14(config)#interface gigabitEthernet 0/1
 R14(config-if)#ip ospf 1 area 0
 R14(config-if)#exit
 R14(config)#end
-write memory
+R14#write memory
 ```
 
 #### Настройка R13
@@ -48,7 +48,7 @@ R13(config)#interface gigabitEthernet 0/1
 R13(config-if)#ip ospf 1 area 0
 R13(config-if)#exit
 R13(config)#end
-write memory
+R13#write memory
 ```
 
 #### Настройка R12
@@ -61,10 +61,29 @@ R12(config)#interface gigabitEthernet 0/1
 R12(config-if)#ip ospf 1 area 0
 R12(config-if)#exit
 R12(config)#end
-write memory
+R12#write memory
 ```
 
 #### Маршрутизаторы R12-R13 находятся в зоне 10. Дополнительно к маршрутам должны получать маршрут по умолчанию.
+
+#### Настройка R14
+```cisco
+R14#conf t
+R14(config)#ip route 0.0.0.0 0.0.0.0 10.0.0.18
+R14(config)#router ospf 1
+R14(config-router)#default-information originate metric 10 metric-type 1
+R14(config-router)#end
+R14#write memory
+```
+#### Настройка R15
+```cisco
+R15#conf t
+R15(config)#ip route 0.0.0.0 0.0.0.0 10.0.0.22
+R15(config)#router ospf 1
+R15(config-router)#default-information originate metric 100 metric-type 1
+R15(config-router)#end
+R15#write memory
+```
 
 #### Настройка R12
 ```cisco
