@@ -70,7 +70,15 @@ R12(config)#end
 R12#write memory
 ```
 
+<br>
+<br>
 #### Маршрутизаторы R12-R13 находятся в зоне 10. Дополнительно к маршрутам должны получать маршрут по умолчанию.
+<br>
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/33.jpg?raw=true">
+  <br>
+  <em>Зона 10</em>
+</p>
 
 #### Настройка R14
 ```cisco
