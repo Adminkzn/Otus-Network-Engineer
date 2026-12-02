@@ -24,7 +24,7 @@ R14(config-if)#exit
 R14(config)#end
 write memory
 ```
-Настройка R14
+Настройка R13
 ```cisco
 R13#conf t
 R13(config)#interface gigabitEthernet 0/0
