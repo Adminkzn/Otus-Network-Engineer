@@ -12,6 +12,19 @@
 
 #### Маршрутизаторы R14-R15 находятся в зоне 0 - backbone.
 
+Настройка R15
+```cisco
+R15#conf t
+R15(config)#interface gigabitEthernet 0/0
+R15(config-if)#ip ospf 1 area 0
+R15(config-if)#exit
+R15(config)#interface gigabitEthernet 0/1
+R15(config-if)#ip ospf 1 area 0
+R15(config-if)#exit
+R15(config)#end
+write memory
+```
+
 Настройка R14
 ```cisco
 R14#conf t
@@ -24,6 +37,7 @@ R14(config-if)#exit
 R14(config)#end
 write memory
 ```
+
 Настройка R13
 ```cisco
 R13#conf t
@@ -34,5 +48,18 @@ R13(config)#interface gigabitEthernet 0/1
 R13(config-if)#ip ospf 1 area 0
 R13(config-if)#exit
 R13(config)#end
+write memory
+```
+
+Настройка R12
+```cisco
+R12#conf t
+R12(config)#interface gigabitEthernet 0/0
+R12(config-if)#ip ospf 1 area 0
+R12(config-if)#exit
+R12(config)#interface gigabitEthernet 0/1
+R12(config-if)#ip ospf 1 area 0
+R12(config-if)#exit
+R12(config)#end
 write memory
 ```
