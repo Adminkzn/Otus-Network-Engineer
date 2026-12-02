@@ -20,7 +20,6 @@ R14(config)#interface gigabitEthernet 0/0
 R14(config-if)#ip ospf 1 are
 R14(config-if)#ip ospf 1 area 0
 R14(config-if)#exit
-R14(config)#interface gigabitEthernet 0/0
 R14(config)#interface gigabitEthernet 0/1
 R14(config-if)#ip ospf 1 area 0
 R14(config-if)#exit
