@@ -12,7 +12,7 @@
 
 #### Маршрутизаторы R14-R15 находятся в зоне 0 - backbone.
 
-Настройка R15
+#### Настройка R15
 ```cisco
 R15#conf t
 R15(config)#interface gigabitEthernet 0/0
@@ -29,7 +29,7 @@ Neighbor ID     Pri   State           Dead Time   Address         Interface
 write memory
 ```
 
-Настройка R14
+#### Настройка R14
 ```cisco
 R14#conf t
 R14(config)#interface gigabitEthernet 0/0
@@ -46,7 +46,7 @@ Neighbor ID     Pri   State           Dead Time   Address         Interface
 write memory
 ```
 
-Настройка R13
+#### Настройка R13
 ```cisco
 R13#conf t
 R13(config)#interface gigabitEthernet 0/0
@@ -63,7 +63,7 @@ Neighbor ID     Pri   State           Dead Time   Address         Interface
 write memory
 ```
 
-Настройка R12
+#### Настройка R12
 ```cisco
 R12#conf t
 R12(config)#interface gigabitEthernet 0/0
@@ -77,5 +77,35 @@ R12#show ip ospf neighbor
 Neighbor ID     Pri   State           Dead Time   Address         Interface
 10.255.0.15       1   FULL/BDR        00:00:32    10.0.0.14       GigabitEthernet0/3
 10.255.0.14       1   FULL/BDR        00:00:35    10.0.0.2        GigabitEthernet0/2
+write memory
+```
+
+#### Маршрутизаторы R12-R13 находятся в зоне 10. Дополнительно к маршрутам должны получать маршрут по умолчанию.
+
+#### Настройка R12
+```cisco
+R12#conf t
+R12(config)#interface range gigabitEthernet 0/0-1
+R12(config-if-range)#ip ospf 1 area 10
+R12(config-if-range)#exit
+R12(config)#router ospf 1
+R12(config-router)#passive-interface gigabitEthernet 0/0
+R12(config-router)#passive-interface gigabitEthernet 0/1
+R12(config-router)#exit
+R12(config)#end
+write memory
+```
+
+#### Настройка R13
+```cisco
+R13#conf t
+R13(config)#interface range gigabitEthernet 0/0-1
+R13(config-if-range)#ip ospf 1 area 10
+R13(config-if-range)#exit
+R13(config)#router ospf 1
+R13(config-router)#passive-interface gigabitEthernet 0/0
+R13(config-router)#passive-interface gigabitEthernet 0/1
+R13(config-router)#exit
+R13(config)#end
 write memory
 ```
