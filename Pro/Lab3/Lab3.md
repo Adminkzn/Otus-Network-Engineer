@@ -112,7 +112,7 @@ R12(config-router)#passive-interface gigabitEthernet 0/0
 R12(config-router)#passive-interface gigabitEthernet 0/1
 R12(config-router)#exit
 R12(config)#end
-write memory
+R12#write memory
 ```
 
 #### Настройка R13
@@ -126,5 +126,5 @@ R13(config-router)#passive-interface gigabitEthernet 0/0
 R13(config-router)#passive-interface gigabitEthernet 0/1
 R13(config-router)#exit
 R13(config)#end
-write memory
+R13#write memory
 ```
