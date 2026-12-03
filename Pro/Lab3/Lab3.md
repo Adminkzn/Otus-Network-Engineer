@@ -119,11 +119,6 @@ R12(config-router)#exit
 R12(config)#end
 R12#write memory
 ```
-<p align="center">
-  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/35.jpg?raw=true" width="600">
-  <br>
-  <em>show ip route</em>
-</p>
 
 #### Настройка R13
 ```cisco
@@ -143,8 +138,24 @@ R13(config-router)#exit
 R13(config)#end
 R13#write memory
 ```
+
 <p align="center">
-  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/36.jpg?raw=true" width="600">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/37.jpg?raw=true" width="600">
   <br>
-  <em>show ip route</em>
+  <em>R12 show ip route</em>
+</p>
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/38.jpg?raw=true" width="600">
+  <br>
+  <em>R13 show ip route</em>
+</p>
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/39.jpg?raw=true" width="600">
+  <br>
+  <em>R14 show ip route</em>
+</p>
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/310.jpg?raw=true" width="600">
+  <br>
+  <em>R15 show ip route</em>
 </p>
