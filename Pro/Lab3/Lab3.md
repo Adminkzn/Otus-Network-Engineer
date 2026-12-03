@@ -114,6 +114,11 @@ R12(config-router)#exit
 R12(config)#end
 R12#write memory
 ```
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/35.jpg?raw=true">
+  <br>
+  <em>show ip route</em>
+</p>
 
 #### Настройка R13
 ```cisco
@@ -128,3 +133,8 @@ R13(config-router)#exit
 R13(config)#end
 R13#write memory
 ```
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/36.jpg?raw=true">
+  <br>
+  <em>show ip route</em>
+</p>
