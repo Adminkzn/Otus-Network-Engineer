@@ -104,10 +104,15 @@ R15#write memory
 #### Настройка R12
 ```cisco
 R12#conf t
+R12(config)#ip route 192.168.10.0 255.255.255.0 10.0.0.93
+R12(config)#ip route 192.168.10.0 255.255.255.0 10.0.0.101
+R12(config)#ip route 10.255.1.0 255.255.255.0 10.0.0.93
+R12(config)#ip route 10.255.1.0 255.255.255.0 10.0.0.101
 R12(config)#interface range gigabitEthernet 0/0-1
 R12(config-if-range)#ip ospf 1 area 10
 R12(config-if-range)#exit
 R12(config)#router ospf 1
+R12(config-router)#redistribute static subnets
 R12(config-router)#passive-interface gigabitEthernet 0/0
 R12(config-router)#passive-interface gigabitEthernet 0/1
 R12(config-router)#exit
@@ -123,10 +128,15 @@ R12#write memory
 #### Настройка R13
 ```cisco
 R13#conf t
+R13(config)#ip route 192.168.10.0 255.255.255.0 10.0.0.97
+R13(config)#ip route 192.168.10.0 255.255.255.0 10.0.0.15
+R13(config)#ip route 10.255.1.0 255.255.255.0 10.0.0.97
+R13(config)#ip route 10.255.1.0 255.255.255.0 10.0.0.15
 R13(config)#interface range gigabitEthernet 0/0-1
 R13(config-if-range)#ip ospf 1 area 10
 R13(config-if-range)#exit
 R13(config)#router ospf 1
+R13(config-router)#redistribute static subnets
 R13(config-router)#passive-interface gigabitEthernet 0/0
 R13(config-router)#passive-interface gigabitEthernet 0/1
 R13(config-router)#exit
