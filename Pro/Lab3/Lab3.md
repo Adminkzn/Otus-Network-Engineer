@@ -195,3 +195,7 @@ R14(config-router)#area 101 stub no-summary
 R15(config)#end
 R14#write memory
 ```
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/312.jpg?raw=true" width="600">
+  <br>
+  <em>R19 show ip route</em>
