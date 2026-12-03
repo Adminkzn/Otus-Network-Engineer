@@ -159,3 +159,26 @@ R13#write memory
   <br>
   <em>R15 show ip route</em>
 </p>
+
+
+#### Маршрутизатор R19 находится в зоне 101 и получает только маршрут по умолчанию.
+<br>
+
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/311.jpg?raw=true">
+  <br>
+  <em>Зона 101</em>
+</p>
+
+#### Настройка R19
+```cisco
+R15#conf t
+R19(config)#interface gigabitEthernet 0/0
+R19(config-if)#ip ospf 1 area 101
+R15(config-if)#exit
+R19(config)#router ospf 1
+R19(config-router)# area 101 stub
+R19(config-router)#
+R15(config)#end
+R15#write memory
+```
