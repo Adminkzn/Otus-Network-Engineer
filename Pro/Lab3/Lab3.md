@@ -180,8 +180,8 @@ R19(config-if)#ip ospf 1 area 101
 R15(config-if)#exit
 R19(config)#router ospf 1
 R19(config-router)# area 101 stub
-R19(config-router)#
-R15(config)#end
+R19(config-router)#exit
+R19(config)#end
 R19#write memory
 ```
 #### Настройка R14
@@ -192,10 +192,51 @@ R14(config-if)#ip ospf 1 area 101
 R14(config-if)#exit
 R14(config)#router ospf 1
 R14(config-router)#area 101 stub no-summary
-R15(config)#end
+R14(config)#end
 R14#write memory
 ```
 <p align="center">
   <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/312.jpg?raw=true" width="600">
   <br>
   <em>R19 show ip route</em>
+
+<br>
+<br>
+
+### Маршрутизатор R20 находится в зоне 102 и получает все маршруты, кроме маршрутов до сетей зоны 101.
+<br>
+
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/313.jpg?raw=true">
+  <br>
+  <em>Зона 102</em>
+</p>
+
+#### Настройка R20
+```cisco
+R20#conf t
+R20(config)#interface gigabitEthernet 0/0
+R20(config-if)#ip ospf 1 area 102
+R20(config-if)#exit
+R20(config)#end
+R20#write memory
+```
+#### Настройка R15
+```cisco
+R15#conf t
+R15(config)#interface gigabitEthernet 0/3
+R15(config-if)#ip ospf 1 area 102
+R15(config-if)#exit
+R15(config)#ip prefix-list AREA101 seq 5 deny 10.0.0.76/30
+R15(config)#ip prefix-list AREA101 seq 10 deny 10.255.0.19/32
+R15(config)#ip prefix-list AREA101 seq 20 permit 0.0.0.0/0 le 32
+R15(config)#router ospf 1
+R15(config-router)#area 102 filter-list prefix AREA101 in
+R15(config-if)#exit
+R15(config)#end
+R15#write memory
+```
+<p align="center">
+  <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/314.jpg?raw=true" width="600">
+  <br>
+  <em>R20 show ip route</em>
