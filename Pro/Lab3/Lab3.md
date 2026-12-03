@@ -10,7 +10,7 @@
 Настроить OSPF в офисе Москва, разделить сеть на зоны и настроить фильтрацию между зонами.
 <br>
 <br>
-#### Маршрутизаторы R14-R15 находятся в зоне 0 - backbone.
+### Маршрутизаторы R14-R15 находятся в зоне 0 - backbone.
 <br>
 
 <p align="center">
@@ -74,7 +74,7 @@ R12#write memory
 <br>
 <br>
 
-#### Маршрутизаторы R12-R13 находятся в зоне 10. Дополнительно к маршрутам должны получать маршрут по умолчанию.
+### Маршрутизаторы R12-R13 находятся в зоне 10. Дополнительно к маршрутам должны получать маршрут по умолчанию.
 <br>
 <p align="center">
   <img src="https://github.com/Adminkzn/Otus-Network-Engineer/blob/main/Pro/Lab3/img/33.jpg?raw=true">
@@ -163,7 +163,7 @@ R13#write memory
 <br>
 <br>
 
-#### Маршрутизатор R19 находится в зоне 101 и получает только маршрут по умолчанию.
+###wr Маршрутизатор R19 находится в зоне 101 и получает только маршрут по умолчанию.
 <br>
 
 <p align="center">
@@ -174,7 +174,7 @@ R13#write memory
 
 #### Настройка R19
 ```cisco
-R15#conf t
+R19#conf t
 R19(config)#interface gigabitEthernet 0/0
 R19(config-if)#ip ospf 1 area 101
 R15(config-if)#exit
@@ -182,5 +182,16 @@ R19(config)#router ospf 1
 R19(config-router)# area 101 stub
 R19(config-router)#
 R15(config)#end
-R15#write memory
+R19#write memory
+```
+#### Настройка R14
+```cisco
+R14#conf t
+R14(config)#interface gigabitEthernet 0/3
+R14(config-if)#ip ospf 1 area 101
+R14(config-if)#exit
+R14(config)#router ospf 1
+R14(config-router)#area 101 stub no-summary
+R15(config)#end
+R14#write memory
 ```
